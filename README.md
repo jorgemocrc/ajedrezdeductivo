@@ -1,0 +1,2 @@
+# ajedrezdeductivo
+Ajedrez Deductivo
